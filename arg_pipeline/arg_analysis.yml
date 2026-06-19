@@ -1,0 +1,15 @@
+name: arg_analysis
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Core alignment and search tools
+  - blast=2.16.0        # tblastn, makeblastdb
+  - miniprot=0.12       # splice-aware protein-to-genome alignment
+  - mafft=7.520         # multiple sequence alignment
+  - bedtools=2.31.1     # sequence extraction from GFF coordinates
+
+  # Python and report-building libraries
+  - python=3.11
+  - openpyxl             # Excel report generation (build_excel_report.py)
